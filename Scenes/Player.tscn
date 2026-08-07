@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dv2y6t1d3xyuu"]
+
+[ext_resource type="Script" uid="uid://c17koxxqvnik7" path="res://Scripts/Player.gd" id="1_kyqiw"]
+[ext_resource type="Texture2D" uid="uid://chg73ajnmqyjq" path="res://Assets/ship.png" id="2_gntrk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dewec"]
+size = Vector2(6, 13)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=2001348869]
+script = ExtResource("1_kyqiw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1176834516]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_dewec")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1551093429]
+texture = ExtResource("2_gntrk")
+
+[node name="Timer" type="Timer" parent="." unique_id=315996863]
+wait_time = 0.2
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

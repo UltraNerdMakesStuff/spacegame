@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bgyn86321p7lt"]
+
+[ext_resource type="PackedScene" uid="uid://dv2y6t1d3xyuu" path="res://Scenes/Player.tscn" id="1_j2wod"]
+[ext_resource type="Texture2D" uid="uid://43bpgb00dvep" path="res://Assets/side_panel.png" id="2_v1qfn"]
+
+[node name="Main" type="Node2D" unique_id=817908395]
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=625136689]
+z_index = -1
+offset_left = -113.0
+offset_top = -216.0
+offset_right = 129.0
+offset_bottom = 69.0
+color = Color(0.081778266, 0.0675592, 0.06495198, 1)
+
+[node name="CharacterBody2D" parent="." unique_id=2001348869 instance=ExtResource("1_j2wod")]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1511136464]
+position = Vector2(0, -90)
+zoom = Vector2(3, 3)
+position_smoothing_enabled = true
+
+[node name="ColorRect" type="TextureRect" parent="." unique_id=575716760]
+offset_left = 100.0
+offset_top = -200.0
+offset_right = 200.0
+offset_bottom = 20.0
+texture = ExtResource("2_v1qfn")
+
+[node name="ColorRect2" type="TextureRect" parent="." unique_id=989249092]
+offset_left = -200.0
+offset_top = -200.0
+offset_right = -100.0
+offset_bottom = 20.0
+texture = ExtResource("2_v1qfn")

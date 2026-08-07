@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://sr6131bqey28"]
+
+[ext_resource type="Script" uid="uid://u0yuubvo7ea2" path="res://Scripts/bullet.gd" id="1_oduel"]
+[ext_resource type="Texture2D" uid="uid://imuewcoykqm5" path="res://Assets/bullet.png" id="2_ycag2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6afsh"]
+radius = 2.2
+
+[node name="Bullet" type="CharacterBody2D" unique_id=265399205]
+z_index = -1
+collision_layer = 0
+collision_mask = 0
+script = ExtResource("1_oduel")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1884229408]
+shape = SubResource("CircleShape2D_6afsh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1119976283]
+texture = ExtResource("2_ycag2")
